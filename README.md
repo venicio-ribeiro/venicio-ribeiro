@@ -41,20 +41,16 @@ Me chamo Vinícius, sou natural do Rio Grande do Sul e atualmente mestrando na U
 
 ### 📊 Estatísticas
 
-<p>
+<p align="left">
   <img 
-    align="left" 
+    src="https://github-readme-stats-eight-theta.vercel.app/api?username=venicio-ribeiro&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
     alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=venicio-ribeiro&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    height="170"
   />
-
   <img 
-      align="left" 
-      alt="Top Langs" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=venicio-ribeiro&theme=tokyonight&layout=compact&custom_title=Linguagens&langs_count=6" 
+    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=venicio-ribeiro&theme=tokyonight&layout=compact&langs_count=6" 
+    alt="Top Langs" 
+    height="170"
   />
 </p>
 
